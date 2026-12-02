@@ -1,4 +1,4 @@
-<img alt="" src="https://www.0547qwu9.com/tab.svg">
+<img alt="" src="https://www.0547qwu9.com/tab-small.svg">
 
 <h1 align="center"> Hi , I'm 0547qwu9</h1></br>
 <!--____________________________________________________________________________________________________-->
