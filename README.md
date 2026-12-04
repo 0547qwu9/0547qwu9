@@ -8,4 +8,11 @@
 
 <p align="center"></p>
 
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?logo=html5&logoColor=white)![Java](https://img.shields.io/badge/java-%23ED8B00.svg?logo=java&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?logo=javascript&logoColor=%23F7DF1E)![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?logo=lua&logoColor=white)![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?logo=markdown&logoColor=white)![Python](https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54)![Rust](https://img.shields.io/badge/rust-%23000000.svg?logo=rust&logoColor=white)
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/luau/luau-original.svg" width="5%" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="5%" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="5%"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="5%" />
+
+          
+
 <p>0547qwu9/README.md is still wip</p>
