@@ -12,20 +12,24 @@
 </p>
 
 <p align="center">
-  <!--JavaScript--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="5%" />
   <!--HTML5--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="5%" />
   <!--CSS3--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="5%" />
-  <!--Rust--><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/rust/dark.svg" width="5%" />
-  <!--Luau--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/luau/luau-original.svg" width="5%" />
-  <!--Lua--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="5%" />
-  <!--TailwindCSS--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="5%" />
+  <!--JavaScript--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="5%" />
   <!--CSS--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="5%" />
+  <!--TailwindCSS--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="5%" />
 </p>
 <p align="center">
   <!--Python--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="5%" />
   <!--PyTorch--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="5%"/>
   <!--PyCharm--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width="5%"/>
   <!--CircuitPython--><img src="https://0547qwu9.com/storage/icon/circuitpython.svg" width="5%"/>
+</p>
+<p align="center">
+  <!--Luau--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/luau/luau-original.svg" width="5%" />
+  <!--Lua--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="5%" />
+</p>
+<p align="center">
+  <!--Rust--><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/rust/dark.svg" width="5%" />
 </p>
 
 <p>0547qwu9/README.md is still wip</p>
