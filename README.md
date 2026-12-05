@@ -23,4 +23,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="5%" />
 </p>
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="5%"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width="5%"/>
+<img src="https://0547qwu9.com/icon/circuitpython.svg" width="5%"/>
+
 <p>0547qwu9/README.md is still wip</p>
