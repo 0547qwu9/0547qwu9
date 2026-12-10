@@ -1,4 +1,4 @@
-<a href="https://github.com/0547qwu9/0547qwu9"><img src="https://www.0547qwu9.com/storage/svg/tab/tab-2160.svg?v5"/></a>
+<a href="https://github.com/0547qwu9/0547qwu9"><img src="https://www.0547qwu9.com/storage/github/tab-2160.svg"/></a>
 
 <h1 align="center">I'm 0547qwu9</h1></br>
 <!--____________________________________________________________________________________________________-->
