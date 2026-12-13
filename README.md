@@ -11,9 +11,37 @@
   <!--Simulation--><a href="https://0547qwu9.com/simulation"><img src="https://img.shields.io/badge/simulation-ffcb3d?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDAwMDAwIiB3aWR0aD0iODAwcHgiIGhlaWdodD0iODAwcHgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgaWQ9ImdyYXZpdHkiIGRhdGEtbmFtZT0iRmxhdCBDb2xvciIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBjbGFzcz0iaWNvbiBmbGF0LWNvbG9yIj48cGF0aCBpZD0ic2Vjb25kYXJ5IiBkPSJNMTYsMTFhMSwxLDAsMCwxLTEtMVY0YTEsMSwwLDAsMSwyLDB2NkExLDEsMCwwLDEsMTYsMTFaTTgsMTFhMSwxLDAsMCwxLTEtMVY0QTEsMSwwLDAsMSw5LDR2NkExLDEsMCwwLDEsOCwxMVptNC0xYTEsMSwwLDAsMS0xLTFWM2ExLDEsMCwwLDEsMiwwVjlBMSwxLDAsMCwxLDEyLDEwWiIgc3R5bGU9ImZpbGw6IHJnYigwLCAwLCAwKTsiPjwvcGF0aD48cmVjdCBpZD0icHJpbWFyeSIgeD0iNyIgeT0iMTIiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIHN0eWxlPSJmaWxsOiByZ2IoMCwgMCwgMCk7Ij48L3JlY3Q+PC9zdmc+" alt="My Simulation"/></a>
 </p>
 
----
+<h2></h2>
+<!--____________________________________________________________________________________________________-->
+<h3>Buy list:</h3>
+<p>Openwrt GL.iNet Flint 2 (GL-MT6000) Wi-Fi 6 Router</p>
+
+<h3>Build:</h3>
+<p>Esp 32 cam///</p>
+<p>Speech to text pi 5///</p>
+<p>3d monitor thing ///</p>
+
+<h3>Web:</h3>
+<p>webrowser//</p>
+<p>Interactive how to get driver licens</p>
+<p>Case clip/</p>
+<p>Yearly recap web of every event</p>
+<p>motd my editor better</p>
+<p>Timed events</p>
+<p>Html todo list aka Carrd</p>
+
+<h3>Minecraft:</h3>
+<p>Limit power usage during peak hours</p>
+<p>Mc dashboard/</p>
+
+<h3>Random:</h3>
+<p>Windows already set up//</p>
+
+
 
 <!--____________________________________________________________________________________________________-->
+
+---
 
 <p align="left">
   <!--HTML5--><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="5%" />
