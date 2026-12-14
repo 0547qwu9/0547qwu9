@@ -21,6 +21,9 @@
 <p>Speech to text pi 5///</p>
 <p>3d monitor thing ///</p>
 
+<h3>Software:</h3>
+<p>better clipping software becasue gamebar and medal is annoying</p>
+
 <h3>Web:</h3>
 <p>webrowser//</p>
 <p>Interactive how to get driver licens</p>
