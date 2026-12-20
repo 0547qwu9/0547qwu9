@@ -17,7 +17,7 @@
 <p>Openwrt GL.iNet Flint 2 (GL-MT6000) Wi-Fi 6 Router</p>
 
 <h3>Build:</h3>
-<p><s>Esp 32 cam///</p>
+<p><s>Esp 32 cam///</s></p>
 <p>Speech to text pi 5///</p>
 <p>3d monitor thing ///</p>
 
