@@ -24,6 +24,8 @@
 <h3>Software:</h3>
 <p>better clipping software becasue gamebar and medal is annoying</p>
 
+<p>make my own os</p>
+
 <h3>Web:</h3>
 <p>webrowser//</p>
 <p>Interactive how to get driver licens</p>
